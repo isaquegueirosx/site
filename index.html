@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mensagem Especial</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            flex-direction: column;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 15px 30px;
+            cursor: pointer;
+            border-radius: 10px;
+            border: none;
+            background-color: #333;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        .flags {
+            font-size: 24px;
+        }
+
+        #mensagem {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            display: none;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="mostrarMensagem()">
+        Klicken 🇩🇪 🇧🇷
+    </button>
+
+    <div id="mensagem">
+        Boa viagem zé, até a próxima, ass. Isaque :)
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
